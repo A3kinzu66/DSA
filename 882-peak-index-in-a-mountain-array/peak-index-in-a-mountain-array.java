@@ -8,6 +8,7 @@ class Solution {
          if (arr[m]>arr[m+1] ){
             if (arr[m]>arr[m-1]){
             var = m;
+            break;
             }
             h = m-1;
          }
