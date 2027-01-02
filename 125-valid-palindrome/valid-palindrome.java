@@ -3,7 +3,6 @@ class Solution {
     int n = s.length();
     int i = 0; 
     int j = n-1;
-    boolean k = true;
     while (i <= j){
     if (!Character.isLetterOrDigit(s.charAt(i))){
     i++;
@@ -16,10 +15,9 @@ class Solution {
  j--;
     }
     else {
-        k = false;
-        break;
+     return false;
     }
     }
-return k;
+return true;
     }
 }
